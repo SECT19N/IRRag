@@ -1,0 +1,62 @@
+PRODUCT: Moleskine Smart Writing Set 2 (Pen+ Ellipse 2 + Smart Notebook)
+RELEASE DATE: March 2026
+MSRP: $279 (set), $89 (notebook only), $199 (pen only)
+
+THE PEN (Pen+ Ellipse 2):
+- Technology: infrared camera in pen tip, tracks position on N-coded paper
+- Battery: USB-C rechargeable, 8 hours continuous writing
+- Charging time: 90 minutes to full
+- Storage: 1,000 pages offline storage, auto-sync when connected
+- Tip: 0.7mm ballpoint, black ink, refillable (standard Moleskine refills)
+- Weight: 24g (lighter than 2023 version by 3g)
+- New 2026: Pressure sensitivity (256 levels) for line thickness variation
+- New 2026: Tilt detection for shading effects
+
+THE NOTEBOOK (Smart Notebook Large):
+- Size: 5" x 8.25" (13 x 21cm)
+- Pages: 176 (dot-ruled N-coded paper)
+- Paper: 85gsm, ivory, acid-free
+- Binding: thread-bound, lay-flat
+- Cover: hard cover, black, rounded corners, elastic closure, ribbon bookmark
+
+DIGITAL FEATURES:
+- Moleskine Notes App (iOS/Android/macOS/Windows)
+  * Real-time ink transfer: see digital ink appear as you write
+  * Tag pages with smart stickers (included): 3 stickers trigger specific actions
+    - Bell icon: set reminder
+    - Flag icon: mark as favorite
+    - Envelope icon: share via email
+
+- Handwriting to Text:
+  * 22 languages supported
+  * 94% accuracy for clear handwriting
+  * Editable text output, preserves original ink image
+
+- Audio Sync:
+  * Record audio while writing
+  * Tap any word to hear audio from that moment
+  * Useful for lectures, meetings, interviews
+
+- Export Formats:
+  * PNG, PDF, SVG (vector), TXT, DOCX
+  * New 2026: Export to Adobe Illustrator (preserves vector paths)
+
+CLOUD INTEGRATION:
+- Auto-sync to: Google Drive, Dropbox, OneDrive, Evernote, Adobe Creative Cloud
+- IFTTT support: trigger automations (e.g., "send to Trello when tagged")
+- API access: developers can build custom integrations
+
+SMART STICKERS (included, 12 total):
+- 3 action stickers (reminder, favorite, share)
+- 9 destination stickers (pre-configured cloud destinations)
+- Reusable: 100+ uses each
+
+UNIQUE 2026 FEATURES:
+- "Pen+ to Pen+" sharing: tap two pens together to transfer pages
+- "Ghost Mode": write on regular paper, pen stores strokes, syncs to blank digital page
+- "Color Ink": new colored refills (blue, red, green) that appear in corresponding digital color
+
+LIMITATIONS:
+- Only works with N-coded Moleskine paper (proprietary dot pattern)
+- Cannot use with standard notebooks
+- Replacement notebooks: $89 for Large, $69 for Pocket size

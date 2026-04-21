@@ -1,0 +1,44 @@
+PRODUCT: HiFiMAN Ananda Nano
+RELEASE DATE: April 2026
+MSRP: $499
+
+DRIVER: Planar magnetic, "Nano Thickness" diaphragm
+- Diaphragm thickness: <1μm (thinnest in HiFiMAN lineup)
+- Stealth magnet array: reduced wave diffraction and distortion
+- Window shade grill design (improved from original Ananda)
+
+SPECIFICATIONS:
+- Frequency response: 8Hz - 55kHz
+- Impedance: 25Ω
+- Sensitivity: 103dB/mW
+- THD: <0.2%
+- Weight: 399g
+
+SOUND SIGNATURE:
+- "Neutral with organic warmth"
+- Bass: flat to 40Hz, gentle roll-off below 20Hz
+- Mids: transparent, slight 1kHz presence dip for depth
+- Treble: extended, detailed, no harshness
+- Soundstage: wide, deep, "speaker-like" imaging
+
+COMFORT:
+- Asymmetrical ear cups: follow natural ear angle
+- Hybrid headband: synthetic leather + breathable mesh
+- Ear pads: hybrid design (pleather outer, velour inner contact)
+- Clamping force: 3.5N (moderate, glasses-friendly)
+
+CABLE:
+- 3m detachable, 3.5mm termination (6.35mm adapter included)
+- Crystalline copper + silver hybrid
+- Optional balanced cable: 4.4mm ($79)
+
+ACCESSORIES:
+- Travel case (semi-rigid, fabric-covered)
+- 6.35mm adapter
+- Owner's guide with frequency response graph
+
+COMPARISON TO ORIGINAL ANANDA:
+- 15% lighter (399g vs 470g)
+- Improved headband padding
+- Nano diaphragm for faster transients
+- Slightly warmer tuning (less upper mid shout)

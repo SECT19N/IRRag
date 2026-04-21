@@ -1,0 +1,76 @@
+PRODUCT: Canon EOS R100 V (Video Edition)
+RELEASE DATE: April 2026
+MSRP: $599 (body-only), $799 (RF-S 18-45mm kit)
+
+SENSOR: 24.1MP APS-C CMOS (Dual Pixel CMOS AF II)
+IMAGE PROCESSOR: DIGIC X
+
+VIDEO SPECIFICATIONS:
+- 4K/30p (oversampled from 5.9K, no crop)
+- 1080/120p (slow motion)
+- Canon Log 3, HDR PQ (HDR10 output)
+- No recording time limits (tested to 6 hours continuous)
+
+FOCUS SYSTEM:
+- Dual Pixel CMOS AF II with 651 zones
+- Eye Detection AF: people, animals, vehicles
+- "Focus Map" display for manual focus assistance (peaking alternative)
+- Rack Focus preset: save 3 focus positions, transition speed configurable 0.5-10 seconds
+
+CREATIVE ASSIST:
+- 10 preset "Looks" including new "Vintage Film", "Cinematic Teal", "Warm Documentary"
+- Each Look adjustable: contrast, saturation, sharpness, color tone, fade
+- Save custom Looks to camera (up to 6)
+
+STREAMING:
+- Clean HDMI output: 4K/30p 10-bit
+- USB-C webcam mode: 1080/30p
+- Canon Camera Connect app: wireless live view + control
+
+BODY:
+- Weight: 356g (lightest Canon EOS R system camera)
+- Grip depth reduced by 8mm vs R50 for portability
+- No EVF (replaced with large cold shoe for accessories)
+- 3.0" tilting touchscreen (no fully articulating to save weight)
+
+BATTERY: LP-E17, 430 shots
+STORAGE: Single UHS-I SD slot
+NOTE: No in-body stabilization. Lens IS only.PRODUCT: Panasonic Lumix S9R
+                                             RELEASE DATE: January 2026
+                                             MSRP: $1,299 (body-only)
+
+                                             SENSOR: 24.2MP Full-Frame CMOS (no low-pass filter)
+                                             IMAGE PROCESSOR: Venus Engine VIII
+
+                                             VIDEO:
+                                             - 6K/30p (Open Gate, 3:2 aspect, 10-bit 4:2:0)
+                                             - 4K/60p (10-bit 4:2:2 internal)
+                                             - 4K/120p (1.5x crop, 10-bit)
+                                             - Anamorphic desqueeze: 1.3x, 1.5x, 2.0x
+                                             - V-Log, V-Gamut (14+ stops dynamic range)
+
+                                             IBIS: 6.5-stop 5-axis, "Dual IS 2" with compatible lenses
+                                             "SHAKE-FREE" MODE: Electronic stabilization + IBIS + post-processing metadata
+
+                                             REAL-TIME LUT SYSTEM:
+                                             - Load up to 10 custom LUTs (.cube format) to camera
+                                             - Apply LUT to photo/video in-camera
+                                             - Preview LUT in EVF/LCD before shooting
+                                             - New "LUT Fusion": blend two LUTs at variable opacity
+
+                                             PHOTO FEATURES:
+                                             - 96MP High Resolution Mode (sensor shift, tripod required)
+                                             - Focus stacking: up to 999 images, step size configurable
+                                             - Live Composite: real-time long exposure preview
+
+                                             BODY:
+                                             - Weight: 486g (lightest full-frame with IBIS)
+                                             - Dimensions: 126.0 x 73.9 x 54.7mm
+                                             - Weather sealed, magnesium alloy chassis
+                                             - Colors: Black, Silver, "Olive Drab" (limited)
+
+                                             EVF: 3.69M-dot OLED, 0.74x magnification
+                                             LCD: 3.0" fully articulating, 1.84M dots, touch
+
+                                             BATTERY: DMW-BLK22, 470 shots
+                                             STORAGE: Dual UHS-II SD slots

@@ -1,0 +1,70 @@
+PRODUCT: Rocketbook Fusion Executive (2026 Edition)
+RELEASE DATE: January 2026
+MSRP: $37
+
+SIZE: 6" x 8.8" (Executive)
+PAGE COUNT: 42 reusable pages
+
+PAGE TEMPLATES (7 styles, 6 pages each):
+1. Lined Pages: 7mm ruled, margin line
+2. Dot Grid: 5mm spacing, subtle gray dots
+3. Weekly Planner: Monday-Sunday horizontal, notes section
+4. Monthly Calendar: 2-page spread, habit tracker sidebar
+5. OKR Template: Objectives + 4 Key Results + weekly check-in boxes
+6. Project Page: timeline Gantt chart (4-week view), resource list
+7. Blank: unruled, watercolor paper texture
+
+REUSABLE TECHNOLOGY:
+- Pages: polyester composite, smooth writing surface
+- Erasability: 500+ reuses per page (tested with Pilot FriXion ink)
+- New 2026: "Fusion Ink" compatibility
+  * Optimized for Pilot FriXion POINT 04 (0.4mm, finest line yet)
+  * Also works with FriXion Ball, Clicker, and new erasable highlighters
+  * Erasable highlighter set: 5 colors, chisel tip, sold separately ($14.99)
+
+ERASURE METHODS:
+1. Damp cloth (included microfiber): wipes clean in 5 seconds
+2. Hair dryer: heat erases ink instantly (for full page reset)
+3. New 2026: "Partial Erase" tool - precision eraser pen for corrections
+
+DIGITAL INTEGRATION:
+- Rocketbook App v6.2 (iOS/Android)
+  * OCR: 35 languages (added Arabic, Thai, Vietnamese in 2026)
+  * Handwriting recognition: 95% accuracy for English print/cursive
+  * Smart titles: auto-detects underlined text as filename
+  
+- Cloud Destinations (7 pre-set, 15 total with custom):
+  * Google Drive, Dropbox, Evernote, OneNote, Box, Slack, email
+  * New 2026: Notion database sync (creates new entry per scan)
+  * New 2026: Obsidian plugin (saves as markdown with frontmatter)
+
+- NFC Tap-to-Share:
+  * 3 NFC tags embedded in inside cover
+  * Tap phone to auto-send to pre-configured destination
+  * LED indicator on tag: green (success), red (retry)
+
+- "Beacon" technology:
+  * Automatic scan detection when phone hovers over page
+  * Auto-crop and perspective correction
+  * Batch scan: flip pages rapidly, app captures each
+
+PHYSICAL FEATURES:
+- Cover: recycled ocean-bound plastic, textured finish
+- Binding: lay-flat spiral, 360° fold-back
+- Pen loop: elastic, fits up to 12mm diameter pens
+- Elastic closure band
+- Inside pocket: holds 3x5 cards, business cards
+
+COLORWAYS:
+- Midnight Blue, Terra Cotta, Sage Green
+- Limited: "Cosmos" (dark purple with constellation foil)
+
+INCLUDED:
+- 1 FriXion POINT 04 black pen
+- Microfiber cloth
+- Rocketbook app QR code for quick setup
+
+ENVIRONMENTAL:
+- 1 Rocketbook = 500+ disposable notebooks saved
+- Cover material: 30% ocean-bound plastic, 70% recycled PET
+- Packaging: 100% recyclable cardboard, no plastic wrap

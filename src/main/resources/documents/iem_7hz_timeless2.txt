@@ -1,0 +1,41 @@
+PRODUCT: 7Hz Timeless 2 (Planar Magnetic IEM)
+RELEASE DATE: March 2026
+MSRP: $219
+
+DRIVER: 14.2mm planar magnetic (isodynamic)
+- Ultra-thin diaphragm: 2μm thickness
+- Dual-sided magnet array: N52 neodymium, symmetric push-pull
+- 7+7 trace pattern on diaphragm (improved from original 5+5)
+
+SPECIFICATIONS:
+- Frequency response: 5Hz - 40kHz
+- Impedance: 15Ω
+- Sensitivity: 110dB/mW
+- THD: <0.3% @ 1kHz
+- Driver matching: ±0.5dB (hand-matched pairs)
+
+TUNING PHILOSOPHY:
+- "Reference with warmth" — flat midrange, gentle sub-bass lift
+- Bass: +3dB shelf below 150Hz
+- Mids: ±1.5dB from 200Hz-4kHz
+- Treble: smooth, no sibilance emphasis
+- Soundstage: wide lateral imaging due to planar driver size
+
+CABLE:
+- 6N single-crystal copper (OCC)
+- 2-pin 0.78mm with pre-formed ear hooks
+- 3.5mm termination (4.4mm balanced available separately)
+
+UNIQUE FEATURES:
+- "Acoustic Lens" nozzle design: flared exit reduces treble peakiness
+- Rear venting: controlled leak for stage presence, reduces pressure buildup
+- Faceplate: CNC-machined aluminum with "sandblasted titanium" finish
+
+INCLUDED:
+- 5 pairs tips (3 silicone, 2 foam)
+- Leatherette carrying case
+- 3.5mm to 6.35mm adapter
+- Filter replacement tool + 3 spare nozzle filters
+
+WEIGHT: 6.8g per earpiece
+REVIEW CONSENSUS (early 2026): "Best planar under $300, fixes original's thin bass"

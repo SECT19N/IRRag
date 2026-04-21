@@ -1,0 +1,43 @@
+PRODUCT: Truthear x Crinacle Zero: RED (2026 Edition)
+RELEASE DATE: February 2026
+MSRP: $54.99 (collaboration with reviewer Crinacle)
+
+DRIVER CONFIGURATION: Dual dynamic driver (10mm + 6mm)
+- 10mm main driver: bio-cellulose diaphragm, sub-bass focus
+- 6mm tweeter: titanium dome, handled crossover at 4kHz via physical damper
+
+CROSSOVER: Physical damper + acoustic tube, no electronic crossover
+
+SPECIFICATIONS:
+- Frequency response: 8Hz - 38kHz
+- Impedance: 28Ω
+- Sensitivity: 118dB/Vrms
+- THD: <0.8%
+
+TUNING:
+- Based on Crinacle's "2023 Target" with modifications
+- Sub-bass: +8dB (elevated for basshead preference)
+- Mid-bass: +2dB (warmth without bloat)
+- Lower mids: -1dB (slight V-shape)
+- Upper mids: +2dB pinna compensation
+- Treble: smooth, no 8kHz peak
+
+UNIQUE FEATURES:
+- "Bass Vent" system: switchable port on back of shell
+  * OPEN: +3dB sub-bass, more air, slightly less isolation
+  * CLOSED: tighter bass, better isolation, -3dB sub-bass
+- Faceplate: translucent red resin with metallic flake
+- Shell: 3D-printed resin, custom-fit inspired shape
+
+CABLE:
+- 4-core oxygen-free copper
+- 2-pin 0.78mm
+- 3.5mm jack with aluminum housing
+
+INCLUDED:
+- 6 pairs tips (various bore sizes for tuning tweak)
+- Hard clamshell case
+- Bass vent adjustment tool
+
+WEIGHT: 4.5g per earpiece
+NOTE: This is the 2026 revision of the 2023 original, with improved driver matching and new red colorway.

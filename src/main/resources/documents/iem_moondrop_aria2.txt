@@ -1,0 +1,45 @@
+PRODUCT: Moondrop Aria 2 (2026 Revision)
+RELEASE DATE: January 15, 2026
+MSRP: $79.99
+
+DRIVER: 10mm liquid crystal polymer (LCP) dynamic driver
+- Revised magnetic circuit with N52 neodymium
+- Brass internal chamber for reduced resonance
+- New "CCAW" voice coil (copper-clad aluminum wire) for faster transient response
+
+SPECIFICATIONS:
+- Frequency response: 10Hz - 40kHz
+- Impedance: 32Ω @ 1kHz
+- Sensitivity: 122dB/Vrms
+- THD: <0.5% @ 1kHz, 94dB
+- Channel matching: ±1dB
+
+CABLE:
+- Silver-plated oxygen-free copper (SPC)
+- 2-pin 0.78mm detachable connectors
+- NEW 2026: Modular termination system
+  * Includes 3.5mm single-ended and 4.4mm balanced jacks
+  * Twist-lock mechanism, gold-plated contacts
+
+TUNING:
+- Follows Moondrop "VDSF Target Response" (Virtual Diffuse Sound Field)
+- Sub-bass shelf: +4dB relative to midrange
+- Mid-bass: flat to avoid bloat
+- Lower treble: +2dB pinna gain at 3kHz
+- Upper treble: smooth roll-off, no peakiness
+
+2026 REVISION CHANGES FROM 2023 MODEL:
+- Fixed driver flex issue (membrane stiffening)
+- Improved 4.4mm balanced jack (was 2.5mm before)
+- New "Starfield" themed carrying case (metallic blue hardshell)
+- Revised nozzle filter (stainless steel mesh, less prone to clogging)
+- Slightly wider bore (5.8mm vs 5.5mm) for better tip compatibility
+
+INCLUDED ACCESSORIES:
+- 3 pairs silicone tips (S/M/L)
+- 1 pair foam tips (M)
+- Carrying case
+- Cleaning brush
+- Modular cable with both jacks
+
+WEIGHT: 4.2g per earpiece (without cable)

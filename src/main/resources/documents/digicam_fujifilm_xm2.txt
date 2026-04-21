@@ -1,0 +1,46 @@
+PRODUCT: Fujifilm X-M2 Mirrorless Camera
+RELEASE DATE: March 15, 2026
+MSRP: $899 (body-only), $1,199 (XF 18-55mm kit), $1,399 (XF 16-80mm kit)
+
+SENSOR: 26.1MP APS-C X-Trans CMOS 4 (back-illuminated)
+IMAGE PROCESSOR: X-Processor 5 (dual-core, 2x faster than X-Pro4)
+ISO RANGE: 160-12,800 (expandable to 80-51,200)
+DYNAMIC RANGE: 14 stops
+
+AUTOFOCUS:
+- 425-point hybrid phase/contrast detection
+- AI subject detection: human, animal, bird, vehicle, airplane, train
+- Eye AF detection range: -7.0 EV
+- Tracking sensitivity: 5 levels configurable
+
+IN-BODY IMAGE STABILIZATION: 7-stop 5-axis IBIS
+MECHANICAL SHUTTER: 1/4000s max, 8fps continuous
+ELECTRONIC SHUTTER: 1/32000s max, 20fps continuous (no blackout)
+
+VIDEO:
+- 6.2K/30p (10-bit 4:2:2 internal, H.265)
+- 4K/60p (oversampled from 6.2K)
+- F-Log2, F-Log, HLG profiles
+- 240fps Full HD (10x slow motion)
+
+UNIQUE FEATURES:
+- "Film Simulation Dial" with 20 modes including new:
+  * Nostalgic Neg. II (warmer shadows than original)
+  * Classic Chrome Deep (+contrast, -saturation variant)
+  * Eterna Cinema Soft (subtle halation effect)
+- "Grain Effect II" with size and strength control
+- Pixel Shift Multi-Shot: 104MP combined images (tripod required)
+
+BODY:
+- Weight: 355g (body only, with battery and card)
+- Dimensions: 121.0 x 71.0 x 49.0mm
+- Weather sealing: 60 points, -10°C operating temperature
+- Colors: Silver, Black, Titanium Gray (limited, 5,000 units)
+
+BATTERY: NP-W235, 450 shots per charge (CIPA)
+STORAGE: Dual UHS-II SD card slots
+CONNECTIVITY: Wi-Fi 6, Bluetooth 5.1, USB-C 3.2 (charging and data)
+
+ACCESSORIES INCLUDED:
+- NP-W235 battery, USB-C cable, shoulder strap, hot shoe cover
+- Optional VG-XM2 vertical grip adds second shutter, dials, and 2nd battery slot

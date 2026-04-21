@@ -1,0 +1,43 @@
+PRODUCT: Sony ZV-E20 II Vlog Camera
+RELEASE DATE: February 2026
+MSRP: $749 (body-only), $999 (16-50mm PZ kit)
+
+SENSOR: 26.0MP APS-C Exmor R CMOS (back-illuminated)
+IMAGE PROCESSOR: BIONZ XR + AI Processing Unit
+
+VIDEO-CENTRIC FEATURES:
+- 4K/60p (no crop, 10-bit 4:2:2 internal)
+- 4K/120p (1.5x crop, 10-bit)
+- S-Cinetone, S-Log3, HLG
+- Active Mode SteadyShot (electronic + optical hybrid)
+- Dynamic Active Mode (additional 30% stabilization crop)
+
+AUDIO SYSTEM:
+- 3-capsule directional microphone with variable pickup pattern
+- Front, rear, surround, auto modes
+- Multi Interface Shoe with digital audio interface
+- 3.5mm mic input, 3.5mm headphone output
+- New "Auto Wind Noise Reduction II" using AI spectral analysis
+
+DISPLAY:
+- 3.0" fully articulating touchscreen (1.04M dots)
+- Touch menu for vlog settings (background defocus, product showcase, soft skin)
+- "Shooting Grip" mode: when mounted on GP-VPT2BT, UI rotates for self-shooting
+
+PRODUCT SHOWCASE MODE:
+- AI detects when object is brought close to lens
+- Instantly shifts focus from face to object and back
+- New "Dual Product" mode tracks face + 2 products simultaneously
+
+LIVE STREAMING:
+- Direct USB-C streaming: 4K/30p or 1080/60p
+- UVC/UAC class compliant (no capture card needed)
+- Compatible with OBS, Zoom, Teams natively
+
+BODY:
+- Weight: 343g (body only)
+- Dimensions: 114.8 x 64.2 x 44.8mm
+- Color: White (vlog-exclusive) or Black
+
+BATTERY: NP-FZ100, 610 shots / 150 minutes video recording
+STORAGE: Single UHS-II SD slot
