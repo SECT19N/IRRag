@@ -2,7 +2,6 @@ package io.github.section.document;
 
 import io.github.section.records.Document;
 
-import java.io.IOException;
 import java.nio.file.DirectoryStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -28,7 +27,7 @@ public class DocumentStore {
                 }
             }
         } catch (Exception e) {
-            System.out.println("Error while loading " + resourceDir + ": " + e.getMessage());;
+            System.out.println("Error while loading " + resourceDir + ": " + e.getMessage());
         }
     }
 
